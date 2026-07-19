@@ -1,0 +1,34 @@
+### Quick Reference 
+
+Last updated: July 19th, 2026
+
+| Minecraft version | Status                | EOL Date        |
+| ----------------- | --------------------- | --------------- |
+| 26.3.x (4.2.x)    | -                     | -               |
+| 26.2.x (4.1.x)    | 🌟 Current            | -               |
+| 26.1.x (4.0.x)    | 🌳 Long-Term Support  | July 16, 2027   |
+| 1.21.11 (3.5.x) and below | 🪾 End-of-Life      | May 25, 2026   |
+
+------
+
+### About our support policy
+QuantuMiz Projects usually follows the similar policy as [Sodium's Support Policy](https://github.com/CaffeineMC/sodium/wiki/Support-Policy). However, the only difference is that there is 'Long-Term Support' instead of 'Branched', which means the additional support will only provided for 1 year, then the support will be dropped and will be marked as End-of-Life.
+
+##### ✨ Future version
+These versions are provided by a work-in-progress branch and not yet considered suitable for general use. It will receive update every week after the new update of Vanilla Minecraft: Java Edition becomes available.
+
+##### 🌟 Current
+These versions are part of the current branch of development, and will receive updates for the latest features, optimizations, and bug fixes every 2 weeks.
+
+##### 🌳 Long-Term Support (LTS)
+These versions have been moved to a separate branch, and will have limited support available compared with Current version, but they will continue to receive occasional update for 1 years. The update will happen every 8 weeks.
+
+##### 🪾 End-of-Life (EOL)
+These versions are historical only and won't receive future updates. The official support will also be dropped once the version reaches end-of-life.
+
+------
+
+> [!NOTE]
+> The policy mentioned above may subject to change at any time depending on the situation.
+
+Support Policy Template by [Sodium](https://github.com/CaffeineMC/sodium).
