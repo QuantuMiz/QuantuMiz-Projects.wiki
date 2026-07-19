@@ -1,5 +1,7 @@
 Last updated: July 19th, 2026 (For QuantuMiz/QuantuMiz CE v4.1.x)
 
+Note: This list is still in WIP. It will be updated as soon as Roon have time to edit.
+
 ## Optimization
 | Mod Name          | Mod Description                               |
 | ----------------- | --------------------------------------------- |
