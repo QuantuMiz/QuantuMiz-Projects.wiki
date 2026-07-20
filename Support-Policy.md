@@ -2,11 +2,11 @@
 
 Last updated: July 19th, 2026
 
-| Minecraft version | Status                | EOL Date        |
-| ----------------- | --------------------- | --------------- |
-| 26.3.x (4.2.x)    | -                     | -               |
-| 26.2.x (4.1.x)    | 🌟 Current            | -               |
-| 26.1.x (4.0.x)    | 🌳 Long-Term Support  | July 16, 2027   |
+| Minecraft version | Codename | Status                | EOL Date        |
+| ----------------- | -------- | --------------------- | --------------- |
+| 26.3.x (4.2.x)    | T        | -                     | -               |
+| 26.2.x (4.1.x)    | Sara     | 🌟 Current            | -               |
+| 26.1.x (4.0.x)    | Rhea     | 🌳 Long-Term Support  | July 16, 2027   |
 | 1.21.11 (3.5.x) and below | 🪾 End-of-Life      | May 25, 2026   |
 
 ------
