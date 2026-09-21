@@ -1,0 +1,1 @@
+This project is NOT an official Minecraft service, affiliated or associated with Mojang Studios, Microsoft, and any individuals mentioned inside this project.
