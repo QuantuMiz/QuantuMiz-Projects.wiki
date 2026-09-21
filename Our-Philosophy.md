@@ -1,0 +1,4 @@
+* We aim to be balance between feature-rich and optimization, implementing feature that was never implemented in Minecraft: Java Edition.
+* We aim to have different authors of each mods, and not excessively steered into specific organizations or developers. This means every features provided with mods will at least have one different authors, as long as the maintainer is still active.
+* We will never have telemetry or any network-dependable features (Such as in-game downloads which requires network connection).
+* We only adds mods which is open-source with free (or less restrictive such as PolyForm Shield) licenses. We never add mods with restrictive license, especially All Rights Reserved (or any restrictive custom licenses that is mostly close to it).
