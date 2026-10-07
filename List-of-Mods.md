@@ -1,4 +1,4 @@
-Last updated: July 19th, 2026 (For QuantuMiz/QuantuMiz CE v4.1.x)
+Last updated: TBD (For QuantuMiz/QuantuMiz CE v4.3.x) - Waiting for mod list to be finalized for update
 
 Note: This list is still in WIP. It will be updated as soon as Roon have time to edit.
 
