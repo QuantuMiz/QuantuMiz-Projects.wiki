@@ -1,10 +1,13 @@
 ## Building the balanced optimizations with QoL features
 > We aim to be balance between feature-rich and optimization, implementing feature that was never implemented in Minecraft: Java Edition.
+
 We have been using several optimization modpack for long time, but there was no better PvP modpack as well, originally started as the EnhancedMod mod collection, and now we have started registering for Modrinth and started making officially packed modpack. And this project is born.
 
 Originally we had no goal at first, but considering Fabulously Optimized, Lunar Client, Badlion Client had tons of unwanted features, Simply Optimized is just too barebone. We decided to make this opportunity to have balance between these modpacks/clients.
 
 Initially, when we launched QuantuMiz EX, we put the QoL features that Vanilla have never implemented as well. And we decided to merge QuantuMiz EX and be part of all QuantuMiz Projects. And this is the current state of QuantuMiz Projects.
+
+We usually cherry-pick the mods carefully, research which features are mainly used and add the such feature to modpack if there is enough popularity.
 
 ## Mod Develper Neutrality
 > We aim to have different authors of each mods, and not excessively steered into specific organizations or developers. This means every features provided with mods will at least have one different authors, as long as the maintainer is still active.
