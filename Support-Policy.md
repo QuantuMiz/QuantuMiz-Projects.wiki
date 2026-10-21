@@ -1,6 +1,6 @@
 ### Quick Reference 
 
-Last updated: October 7, 2026
+Last updated: October 21, 2026
 
 | Minecraft version | Codename | Status | EOL Date        |
 | ----------------- | -------- | ------ | --------------- |
