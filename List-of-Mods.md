@@ -1,6 +1,4 @@
-Last updated: TBD (For QuantuMiz/QuantuMiz CE v4.3.x) - Waiting for mod list to be finalized for update
-
-Note: This list is still in WIP. It will be updated as soon as Roon have time to edit.
+Last updated: October 22, 2026 (For QuantuMiz/QuantuMiz CE v4.3.x / MC 26.3)
 
 ## Optimization
 | Mod Name          | Mod Description                               |
@@ -11,18 +9,22 @@ Note: This list is still in WIP. It will be updated as soon as Roon have time to
 | [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | Reduce resource usage while Minecraft is in the background, idle, or on battery. |
 | [Fast Noise](https://modrinth.com/mod/zfastnoise) | Vanilla Worldgen optimization mod |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | Memory usage optimizations |
+| [Ixeris](https://modrinth.com/mod/ixeris) | Buffered raw input and threaded event polling |
 | [Lithium](https://modrinth.com/mod/lithium) | No-compromises game logic optimization mod, useful for both single-player games and multi-player servers. |
+| [ModernFix](https://modrinth.com/mod/modernfix) or [ModernFix-mVUS](https://modrinth.com/mod/modernfix-mvus) | All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods! |
 | [Sodium](https://modrinth.com/mod/sodium) | A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter. |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | A Sodium addon that adds features that shouldn't be in Sodium. |
 
 ## Quality of Life
 | Mod Name          | Mod Description                               |
 | ----------------- | --------------------------------------------- |
-| [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Allows you to play Minecraft in a borderless fullscreen window. |
 | [Controlify](https://modrinth.com/mod/controlify) | Adds the best controller support to Minecraft Java edition! |
+| [e4mc](https://modrinth.com/mod/e4mc) | Open a LAN server to anyone, anywhere, anytime. |
+| [FastQuit](https://modrinth.com/mod/fastquit) | Lets you return to the Title Screen early while your world is still saving in the background! |
 | [Language Reload](https://modrinth.com/mod/language-reload) | Reduces load times and adds fallbacks for languages |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | Increases the maximum length of chat history. |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | Alternative Options Menu for Sodium |
+| [Renice Shot](https://modrinth.com/mod/renice-shot) | A Fabric client mod for taking high-resolution screenshots. |
 
 ## Utility
 | Mod Name          | Mod Description                               |
@@ -34,6 +36,7 @@ Note: This list is still in WIP. It will be updated as soon as Roon have time to
 ## Aesthetic
 | Mod Name          | Mod Description                               |
 | ----------------- | --------------------------------------------- |
+| [BetterGrassify](https://modrinth.com/mod/bettergrassify) | Gamers can finally touch grass!? OptiFine's Fancy and Fast better grass implemented on Fabric and NeoForge! |
 | [Continuity](https://modrinth.com/mod/continuity) | A Minecraft mod that allows for efficient connected textures |
 | [Iris Shaders](https://modrinth.com/mod/iris) | A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs |
 
@@ -51,17 +54,17 @@ These mods are only included in QuantuMiz: Competitive Edition.
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | A mod that hides or changes the crosshair dependent on context |  |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | This is a mod that enables usage of the Kotlin programming language for Fabric mods. | Library Mod |
 | [Gamma Utils](https://modrinth.com/mod/gamma-utils) | Gamma / Brightness / Night Vision mod, making it easy to see in the dark. Basically Fullbright for Fabric and NeoForge. |
-| [Nametag Tweaks](https://modrinth.com/mod/nametagtweaks) | A small QOL mod that lets you change the look of nametags. | Discontinued |
 | [OneConfig](https://modrinth.com/mod/oneconfig) | Access all your mod settings in one place, with a sleek and intuitive interface. |  |
 | [Plasmo Voice](https://modrinth.com/plugin/plasmo-voice) | A proximity voice chat mod with audio positioning and lots of features |  |
-| [Scoreboard Tweaks](https://modrinth.com/mod/scoreboardtweaks) | Client side customization of Minecraft's Scoreboard/Sidebar | Discontinued |
+| [PolyNametag](https://modrinth.com/mod/polynametag) | An extremely customizable nametag mod. |  |
 | [Simple HUD Enhanced](https://modrinth.com/mod/simple-hud-enhanced) | A Fabric Minecraft mod that enhances the game's HUD by introducing customizable elements and features to display information. |  |
-| [Tab Tweaks](https://modrinth.com/mod/tabtweaks) | Improvements and customization for Minecraft's Tab / Player List HUD | Discontinued |
 | [TipTapShow](https://modrinth.com/mod/tiptapshow) | A mod for Fabric to show your keystrokes ingame |  |
 | [Toggle Toggle Sprint](https://modrinth.com/mod/toggle-toggle-sprint) | A toggle-sprint mod for modern versions of Minecraft using the existing control toggles |  |
 | [UniLib](https://modrinth.com/mod/unilib) | A common set of Utilities, designed for over 50 versions of Minecraft! | Library Mod |
+| [VanillaHUD](https://modrinth.com/mod/vanillahud) | A mod that modifies various vanilla HUD elements, such as the bossbar, action bar, sidebar / scoreboard, hotbar, title / subtitle, and more. |  |
 | [WAIG: Where Am I Going](https://modrinth.com/mod/waig) | Fabric mod for Minecraft, adds a minimal RPG-inspired compass HUD to the game. |  |
-| [Zoomify](https://modrinth.com/mod/zoomify) | A zoom mod with infinite customizability. |
+| [ZConfig](https://modrinth.com/mod/zconfig) | A mixin config plugin for zfastnoise | Library Mod |
+| [Zoomify](https://modrinth.com/mod/zoomify) | A zoom mod with infinite customizability. |  |
 
 ## Privacy
 | Mod Name          | Mod Description                               |
