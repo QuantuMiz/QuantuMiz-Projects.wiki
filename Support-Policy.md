@@ -4,8 +4,8 @@ Last updated: October 7, 2026
 
 | Minecraft version | Codename | Status | EOL Date        |
 | ----------------- | -------- | ------ | --------------- |
-| 27.2.x (4.5.x)    | V        |   -   | -               |
-| 27.1.x (4.4.x)    | Ulysses  |   -   | -               |
+| 27.2.x (4.5.x)    | A        |   -   | -               |
+| 27.1.x (4.4.x)    | V        |   -   | -               |
 | 26.4.x (4.3.x)    | Ulysses  |   -   | -               |
 | 26.3.x (4.2.x)    | Teresa   |   🌟   | -               |
 | 26.2.x (4.1.x)    | Sara     |   🪾   | October 21, 2026 |
