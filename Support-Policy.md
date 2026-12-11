@@ -1,11 +1,13 @@
 ### Quick Reference 
+> [!IMPORTANT]
+> Starting with 27.1, version names are decided with YY.MM (e.g. March 2027 release becomes v27.03) as the development of Minecraft shifted to regular drops. v4.3.x will be the last branch that will use the v4.0.x.
 
-Last updated: October 21, 2026
+Last updated: December 11, 2026
 
 | Minecraft version | Codename | Status | EOL Date        |
 | ----------------- | -------- | ------ | --------------- |
-| 27.2.x (4.5.x)    | A        |   -   | -               |
-| 27.1.x (4.4.x)    | Victoria |   -   | -               |
+| 27.2.x (27.06.x)    | A        |   -   | -               |
+| 27.1.x (27.03.x)    | Victoria |   -   | -               |
 | 26.4.x (4.3.x)    | Ulysses  |   ✨   | TBD               |
 | 26.3.x (4.2.x)    | Teresa   |   🌟   | January 2027 (predicted) |
 | 26.2.x (4.1.x)    | Sara     |   🪾   | October 21, 2026 |
