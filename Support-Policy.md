@@ -5,9 +5,9 @@ Last updated: October 21, 2026
 | Minecraft version | Codename | Status | EOL Date        |
 | ----------------- | -------- | ------ | --------------- |
 | 27.2.x (4.5.x)    | A        |   -   | -               |
-| 27.1.x (4.4.x)    | V        |   -   | -               |
-| 26.4.x (4.3.x)    | Ulysses  |   -   | -               |
-| 26.3.x (4.2.x)    | Teresa   |   🌟   | TBD             |
+| 27.1.x (4.4.x)    | Victoria |   -   | -               |
+| 26.4.x (4.3.x)    | Ulysses  |   ✨   | TBD               |
+| 26.3.x (4.2.x)    | Teresa   |   🌟   | January 2027 (predicted) |
 | 26.2.x (4.1.x)    | Sara     |   🪾   | October 21, 2026 |
 | 26.1.x (4.0.x)    | Rhea     |   🌳   | July 16, 2027   |
 | 1.21.11 (3.5.x) and below | - |   🪾   | May 25, 2026   |
